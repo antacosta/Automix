@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+
+# analysis sidecars and rendered clips are local, reproducible outputs
+/cache/
+/out/
+
+ratings.jsonl
